@@ -1,9 +1,16 @@
-async function cargar() {
-    const respuestas = await fetch("/api/formularios");
+async function cargar(desde = "", hasta = "") {
+    const datos = new URLSearchParams({ desde: desde, hasta: hasta });
+    const respuestas = await fetch(`/api/formularios?${datos}`);
     const registros = await respuestas.json();
+    document.getElementById("contador").textContent = `${registros.length} habitaciones revisadas`;
 
-    let html ="";
-    for (const r of registros.reverse()){
+    if (registros.length === 0) {
+        document.getElementById("lista").innerHTML = "<p>No hay registros en esas fechas.</p>";
+        return;
+    }
+
+    let html = "";
+    for (const r of registros.reverse()) {
         const fecha = r.hora ? new Date(r.hora).toLocaleString("es-CO") : "Sin fecha";
 
         const cumplieron = r.items.filter(c => c.estados === "cumple").length;
@@ -12,8 +19,8 @@ async function cargar() {
         const no_aplicaron = r.items.filter(c => c.estados === "no_aplica").length;
 
         const cumplimiento = evaluado > 0
-        ? Math.round(cumplieron / evaluado * 100) + "%" 
-        : "-";
+            ? Math.round(cumplieron / evaluado * 100) + "%"
+            : "-";
 
         html += `
         <div class="tarjeta">
@@ -34,4 +41,16 @@ async function cargar() {
     document.getElementById("lista").innerHTML = html;
 }
 
-cargar()
+cargar();
+
+document.getElementById("filtrar").addEventListener("click", () => {
+    const desde = document.getElementById("desde").value;
+    const hasta = document.getElementById("hasta").value;
+    cargar(desde, hasta);
+});
+
+document.getElementById("quitarFiltro").addEventListener("click", () => {
+    document.getElementById("desde").value = "";
+    document.getElementById("hasta").value = "";
+    cargar();
+});

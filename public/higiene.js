@@ -14,9 +14,21 @@ const ACCIONES = {
 }
 
 
-async function cargar() {
-    const respuestas = await fetch("/api/lavado");
+async function cargar(desde = "", hasta = "") {
+    const datos = new URLSearchParams({ desde: desde, hasta: hasta });
+    const respuestas = await fetch(`/api/lavado?${datos}`);
     const chequeo = await respuestas.json()
+    let totalChequeos = 0;
+
+    for (const c of chequeo) {
+        totalChequeos += c.bloques.length;
+    }
+    document.getElementById("contador").textContent = `${chequeo.length} registros · ${totalChequeos} chequeos`;
+
+    if (chequeo.length === 0) {
+        document.getElementById("higiene").innerHTML = "<p>No hay registros en esas fechas.</p>";
+        return;
+    }
 
     let html = "";
     for (const c of chequeo.reverse()) {
@@ -26,7 +38,6 @@ async function cargar() {
         for (const i of c.bloques) {
             detalles += `<li>${i.n}.  ${INDICACIONES[i.indicacion]}: ${ACCIONES[i.accion]}</li>`;
         }
-        console.log(fecha, c.perfil, "chequeos", c.bloques.length, detalles);
 
         html += `
         <div class="tarjeta">
@@ -43,4 +54,16 @@ async function cargar() {
     }
     document.getElementById("higiene").innerHTML = html;
 }
-cargar()
+cargar();
+
+document.getElementById("filtrar").addEventListener("click", () => {
+    const desde = document.getElementById("desde").value;
+    const hasta = document.getElementById("hasta").value;
+    cargar(desde, hasta);
+});
+
+document.getElementById("quitarFiltro").addEventListener("click", () => {
+    document.getElementById("desde").value = "";
+    document.getElementById("hasta").value = "";
+    cargar();
+});

@@ -4216,5 +4216,3026 @@
         "evaluar": ""
       }
     ]
+  },
+  {
+    "id": 1793797737975,
+    "hora": "2026-11-04T13:08:57.975Z",
+    "habitacion": "309",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793797765433,
+    "hora": "2026-11-04T13:09:25.433Z",
+    "habitacion": "310",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793797791569,
+    "hora": "2026-11-04T13:09:51.569Z",
+    "habitacion": "310",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793797820876,
+    "hora": "2026-11-04T13:10:20.876Z",
+    "habitacion": "311",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793797882885,
+    "hora": "2026-11-04T13:11:22.885Z",
+    "habitacion": "312",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793797903947,
+    "hora": "2026-11-04T13:11:43.947Z",
+    "habitacion": "313",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793799080442,
+    "hora": "2026-11-04T13:31:20.442Z",
+    "habitacion": "407",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793799129669,
+    "hora": "2026-11-04T13:32:09.669Z",
+    "habitacion": "406",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793799157273,
+    "hora": "2026-11-04T13:32:37.273Z",
+    "habitacion": "403",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793825043159,
+    "hora": "2026-11-04T20:44:03.159Z",
+    "habitacion": "307",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793825054333,
+    "hora": "2026-11-04T20:44:14.333Z",
+    "habitacion": "308",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793885855835,
+    "hora": "2026-11-05T13:37:35.835Z",
+    "habitacion": "407",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793885886892,
+    "hora": "2026-11-05T13:38:06.892Z",
+    "habitacion": "406",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793885919576,
+    "hora": "2026-11-05T13:38:39.576Z",
+    "habitacion": "403",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793886093346,
+    "hora": "2026-11-05T13:41:33.346Z",
+    "habitacion": "309",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793886117355,
+    "hora": "2026-11-05T13:41:57.355Z",
+    "habitacion": "310",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793886148405,
+    "hora": "2026-11-05T13:42:28.405Z",
+    "habitacion": "311",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793886196438,
+    "hora": "2026-11-05T13:43:16.438Z",
+    "habitacion": "312",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793886221066,
+    "hora": "2026-11-05T13:43:41.066Z",
+    "habitacion": "313",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793886286464,
+    "hora": "2026-11-05T13:44:46.464Z",
+    "habitacion": "307",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793886310282,
+    "hora": "2026-11-05T13:45:10.282Z",
+    "habitacion": "308",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793991601220,
+    "hora": "2026-11-06T19:00:01.220Z",
+    "habitacion": "309",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793991660034,
+    "hora": "2026-11-06T19:01:00.034Z",
+    "habitacion": "311",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793991694417,
+    "hora": "2026-11-06T19:01:34.417Z",
+    "habitacion": "312",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793991709002,
+    "hora": "2026-11-06T19:01:49.002Z",
+    "habitacion": "313",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793991733972,
+    "hora": "2026-11-06T19:02:13.972Z",
+    "habitacion": "307",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793991769355,
+    "hora": "2026-11-06T19:02:49.355Z",
+    "habitacion": "308",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793991892270,
+    "hora": "2026-11-06T19:04:52.270Z",
+    "habitacion": "407",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793991927280,
+    "hora": "2026-11-06T19:05:27.280Z",
+    "habitacion": "406",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1793991992969,
+    "hora": "2026-11-06T19:06:32.969Z",
+    "habitacion": "403",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794238789567,
+    "hora": "2026-11-09T15:39:49.567Z",
+    "habitacion": "309",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794238834824,
+    "hora": "2026-11-09T15:40:34.824Z",
+    "habitacion": "310",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794238859979,
+    "hora": "2026-11-09T15:40:59.979Z",
+    "habitacion": "311",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794238902265,
+    "hora": "2026-11-09T15:41:42.265Z",
+    "habitacion": "312",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794238956827,
+    "hora": "2026-11-09T15:42:36.827Z",
+    "habitacion": "313",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794238993161,
+    "hora": "2026-11-09T15:43:13.161Z",
+    "habitacion": "307",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794239015531,
+    "hora": "2026-11-09T15:43:35.531Z",
+    "habitacion": "308",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794239256934,
+    "hora": "2026-11-09T15:47:36.934Z",
+    "habitacion": "407",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": "Únicamente usa bata "
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794239320042,
+    "hora": "2026-11-09T15:48:40.042Z",
+    "habitacion": "403",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": "Solo bata"
+      },
+      {
+        "n": 9,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794258008947,
+    "hora": "2026-11-09T21:00:08.947Z",
+    "habitacion": "305",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794321560162,
+    "hora": "2026-11-10T14:39:20.162Z",
+    "habitacion": "313",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794321601401,
+    "hora": "2026-11-10T14:40:01.401Z",
+    "habitacion": "312",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794321643910,
+    "hora": "2026-11-10T14:40:43.910Z",
+    "habitacion": "309",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794321670692,
+    "hora": "2026-11-10T14:41:10.692Z",
+    "habitacion": "310",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794321699958,
+    "hora": "2026-11-10T14:41:39.958Z",
+    "habitacion": "311",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794321846612,
+    "hora": "2026-11-10T14:44:06.612Z",
+    "habitacion": "407",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794321912646,
+    "hora": "2026-11-10T14:45:12.646Z",
+    "habitacion": "403",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_aplica",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794408212410,
+    "hora": "2026-11-11T14:43:32.410Z",
+    "habitacion": "413",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794408242473,
+    "hora": "2026-11-11T14:44:02.473Z",
+    "habitacion": "312",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794408281782,
+    "hora": "2026-11-11T14:44:41.782Z",
+    "habitacion": "308",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "cumple",
+        "evaluar": "Únicamente usa bata "
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794408318858,
+    "hora": "2026-11-11T14:45:18.858Z",
+    "habitacion": "309",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794408336801,
+    "hora": "2026-11-11T14:45:36.801Z",
+    "habitacion": "310",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
+  },
+  {
+    "id": 1794408363486,
+    "hora": "2026-11-11T14:46:03.486Z",
+    "habitacion": "311",
+    "items": [
+      {
+        "n": 1,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 2,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 3,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 4,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 5,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 6,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 7,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 8,
+        "estados": "no_cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 9,
+        "estados": "cumple",
+        "evaluar": ""
+      },
+      {
+        "n": 10,
+        "estados": "cumple",
+        "evaluar": ""
+      }
+    ]
   }
 ]

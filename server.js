@@ -152,12 +152,29 @@ function guardar(archivo, nuevo) {
     return borrador;
 }
 
+function filtrarPorFecha(lista, desde, hasta) {
+    return lista.filter(p => {
+        const momento = new Date(p.hora);
+
+        if (desde && momento < new Date(desde + "T00:00:00")) {
+            return false;
+        }
+        if (hasta && momento > new Date(hasta + "T23:59:59.999")) {
+            return false;
+        }
+        return true;
+    });
+}
+
+
+
+
 app.get("/api/formularios", (req, res) => {
-    res.json(leer(ARCHIVO));
+    res.json(filtrarPorFecha(leer(ARCHIVO), req.query.desde, req.query.hasta));
 });
 
 app.get("/api/lavado", (req, res) => {
-    res.json(leer(MANOS));
+    res.json(filtrarPorFecha(leer(MANOS), req.query.desde, req.query.hasta));
 });
 
 app.post("/api/formularios", (req, res) => {
@@ -172,8 +189,10 @@ app.post("/api/lavado", (req, res) => {
 });
 
 app.get("/api/lavado/excel", async (req, res) => {
-    await enviarExel(res, leer(MANOS), "lavado.xlsx");
-});
+    // filtros 
+    const filtrados = filtrarPorFecha(leer(MANOS), req.query.desde, req.query.hasta);
+    await enviarExel(res, filtrados, "lavado.xlsx")
+})
 
 app.get("/api/lavado/excel/:id", async (req, res) => {
     const id = Number(req.params.id);
@@ -187,8 +206,10 @@ app.get("/api/lavado/excel/:id", async (req, res) => {
 });
 
 app.get("/api/formularios/excel", async (req, res) => {
-    await enviarExelAislamiento(res, leer(ARCHIVO), "Aislamiento.xlsx");
+    const filtrados = filtrarPorFecha(leer(ARCHIVO), req.query.desde, req.query.hasta);
+    await enviarExelAislamiento(res, filtrados, "Aislamiento.xlsx");
 });
+
 
 app.get("/api/formularios/excel/:id", async (req, res) => {
     const id = Number(req.params.id);

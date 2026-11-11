@@ -16,9 +16,14 @@
             <a href="index.html" class="boton">Inicio</a>
         </div>
         <h1>Lista Guardados</h1>
-        <div class="barra">
-            <a href="/api/formularios/excel" class="boton">Descargar</a>
-        </div>
+        <p id="contador" class="contador"></p>
+        <form class="filtro" action="/api/formularios/excel" method="get">
+            <label>Desde <input type="date" name="desde" id="desde"></label>
+            <label>hasta <input type="date" name="hasta" id="hasta"></label>
+            <button type="button" id="filtrar" class="boton">Filtrar</button>
+            <button type="button" id="quitarFiltro" class="boton">Ver todos</button>
+            <button type="submit" class="boton">Descargar Excel</button>
+        </form>
         <div id="lista"></div>
         <script src="lista.js"></script>
     </div>

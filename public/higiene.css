@@ -29,6 +29,7 @@ body {
     justify-content: space-between;
     margin: 0;
 }
+
 .descargar {
     display: flex;
     justify-content: space-between;
@@ -105,8 +106,71 @@ h1 {
     border-bottom: none;
 }
 
+.filtro {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 10px;
+    margin: 0 0 16px;
+    padding: 14px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(43, 42, 51, 0.08);
+}
+
+.filtro label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #77758a;
+}
+
+.filtro input[type="date"] {
+    padding: 8px 10px;
+    font: inherit;
+    font-size: 15px;
+    color: #2b2a33;
+    border: 2px solid #d0d7de;
+    border-radius: 8px;
+}
+
+.filtro input[type="date"]:focus {
+    outline: none;
+    border-color: #0f766e;
+}
+
+.filtro .boton {
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.filtro button[type="submit"] {
+    margin-left: auto;
+    background: #0f766e;
+    color: white;
+}
+
+.filtro button[type="submit"]:hover {
+    background: #115e59;
+}
+
+.contador {
+    display: inline-block;
+    margin: 0 0 12px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0f766e;
+    background: #ccfbf1;
+    border-radius: 999px;
+}
+
 @media(min-width:1230px) {
-    .logo{
+    .logo {
         position: fixed;
         top: 16px;
         right: 16px;
