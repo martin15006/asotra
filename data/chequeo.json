@@ -2696,5 +2696,80 @@
         "accion": "lv"
       }
     ]
+  },
+  {
+    "id": 1794422162461,
+    "hora": "2026-11-11T18:36:02.461Z",
+    "perfil": "Auxiliar mujer",
+    "servicio": "Hospitalizacion B",
+    "bloques": [
+      {
+        "n": 1,
+        "indicacion": "ant_pac",
+        "accion": "guantes"
+      }
+    ]
+  },
+  {
+    "id": 1794422310570,
+    "hora": "2026-11-11T18:38:30.570Z",
+    "perfil": "Auxiliar mujer",
+    "servicio": "Hospitalizacion B",
+    "bloques": [
+      {
+        "n": 1,
+        "indicacion": "desp_pac",
+        "accion": "fm"
+      }
+    ]
+  },
+  {
+    "id": 1794422891458,
+    "hora": "2026-11-11T18:48:11.458Z",
+    "perfil": "Auxiliar mujer",
+    "servicio": "Hospitalizacion B",
+    "bloques": [
+      {
+        "n": 1,
+        "indicacion": "ant_pac",
+        "accion": "guantes"
+      },
+      {
+        "n": 2,
+        "indicacion": "desp_pac",
+        "accion": "lv"
+      }
+    ]
+  },
+  {
+    "id": 1794423281652,
+    "hora": "2026-11-11T18:54:41.652Z",
+    "perfil": "Auxiliar mujer",
+    "servicio": "Hospitalizacion B",
+    "bloques": [
+      {
+        "n": 1,
+        "indicacion": "desp_ent_p",
+        "accion": "lv"
+      }
+    ]
+  },
+  {
+    "id": 1794430564603,
+    "hora": "2026-11-11T20:56:04.603Z",
+    "perfil": "Auxiliar mujer",
+    "servicio": "Hospitalizacion B",
+    "bloques": [
+      {
+        "n": 1,
+        "indicacion": "ant_pac",
+        "accion": "guantes"
+      },
+      {
+        "n": 2,
+        "indicacion": "desp_pac",
+        "accion": "fm"
+      }
+    ]
   }
 ]
